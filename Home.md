@@ -15,5 +15,7 @@
 * Images
 * Styles
 
-![Εικόνα 1](https://user-images.githubusercontent.com/75385284/212958360-ff519335-80b0-4971-9250-80d4e664eb58.png)
+![Εικόνα 1](https://user-images.githubusercontent.com/75385284/212958360-ff519335-80b0-4971-9250-80d4e664eb58.png) 
+![image](https://user-images.githubusercontent.com/75385284/212958483-aa436655-4618-4563-9a03-8e7ca742c6f2.png)
+
 
