@@ -14,3 +14,6 @@
 * Fxml
 * Images
 * Styles
+
+![Εικόνα 1](https://user-images.githubusercontent.com/75385284/212958360-ff519335-80b0-4971-9250-80d4e664eb58.png)
+
